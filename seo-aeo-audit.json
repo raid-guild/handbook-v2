@@ -1,5 +1,7 @@
 {
-  "status": "blocked",
+  "status": "warning",
+  "outcome": "warning",
+  "verifiedSourceRevision": "d5a2031",
   "scope": "Retired Nextra mirror only; not canonical handbook production",
   "baseRevision": "0e3993a",
   "contentHash": "c3fe209afe36637bae5c503c7b01ed5bae32286d8e4d21f6688680f8a8f9cebf",
@@ -10,11 +12,10 @@
     "lint": "passed after importing URL from node:url in the new test; initial missing-import lint failure resolved",
     "diffCheck": "passed",
     "verifiedCanonicalTargets": "30 returned HTTP 200",
-    "build": "not run; dependencies not installed",
+    "build": "passed: CIRCLE_NODE_TOTAL=2 yarn build, including Pagefind. Default 47-worker build compiled but exited137 at page data; single-worker retry passed without tracked configuration changes.",
+    "runtime": "passed against local production next start using node:http explicit Host: 30 permanent redirects, target paths and two query parameters retained; unknown mirror path404 plus noindex; existing magic.svg asset200; other hostname unaffected. Initial Node fetch Host-header probe did not send intended host and was discarded; direct HTTP probe passed. Server stopped in finally.",
     "productionRedirectAndQueryChecks": "pending deployment"
   },
-  "blockers": [
-    "Canonical handbook uses a different source repository; robots, breadcrumbs and social image are absent here.",
-    "Build and rendered host/query behavior must be verified before publication."
-  ]
+  "blockers": [],
+  "warnings": ["Canonical handbook robots, breadcrumbs and social image are separate out-of-scope source work, not included in this mirror PR.", "Live deployment checks remain pending after owner-authorized merge."]
 }
