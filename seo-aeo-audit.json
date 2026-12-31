@@ -1,0 +1,19 @@
+{
+  "status": "blocked",
+  "scope": "Retired Nextra mirror only; not canonical handbook production",
+  "baseRevision": "0e3993a",
+  "contentHash": "738fe7365c88548de9b70af2c44f9944ce6d0ad2df0ea62efb697a98da1705fb",
+  "hashMethod": "SHA-256 of sorted path + NUL + file bytes + NUL",
+  "files": ["legacy-mirror.mjs", "next.config.mjs", "tests/legacy-mirror.test.mjs"],
+  "checks": {
+    "nodeTests": "3 passed",
+    "diffCheck": "passed",
+    "verifiedCanonicalTargets": "30 returned HTTP 200",
+    "build": "not run; dependencies not installed",
+    "productionRedirectAndQueryChecks": "pending deployment"
+  },
+  "blockers": [
+    "Canonical handbook uses a different source repository; robots, breadcrumbs and social image are absent here.",
+    "Build and rendered host/query behavior must be verified before publication."
+  ]
+}
