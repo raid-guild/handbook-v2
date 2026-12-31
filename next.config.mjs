@@ -1,6 +1,7 @@
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import nextra from 'nextra';
+import { mirrorRedirects, mirrorHeaders } from './legacy-mirror.mjs';
 
 const withNextra = nextra({
   staticImage: true,
@@ -14,6 +15,8 @@ const themeMdxComponents = path.join(
 );
 
 export default withNextra({
+  redirects: async () => mirrorRedirects(),
+  headers: async () => mirrorHeaders(),
   reactStrictMode: true,
   webpack: config => {
     config.resolve.alias['next-mdx-import-source-file'] = themeMdxComponents;
