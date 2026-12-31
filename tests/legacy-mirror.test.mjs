@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
+import { URL } from 'node:url';
 import { mirrorRedirects, mirrorHeaders, mirrorHost } from '../legacy-mirror.mjs';
 
 test('mirror redirects only the retired host and verified document routes', () => {

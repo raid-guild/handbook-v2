@@ -2,11 +2,12 @@
   "status": "blocked",
   "scope": "Retired Nextra mirror only; not canonical handbook production",
   "baseRevision": "0e3993a",
-  "contentHash": "738fe7365c88548de9b70af2c44f9944ce6d0ad2df0ea62efb697a98da1705fb",
+  "contentHash": "c3fe209afe36637bae5c503c7b01ed5bae32286d8e4d21f6688680f8a8f9cebf",
   "hashMethod": "SHA-256 of sorted path + NUL + file bytes + NUL",
   "files": ["legacy-mirror.mjs", "next.config.mjs", "tests/legacy-mirror.test.mjs"],
   "checks": {
     "nodeTests": "3 passed",
+    "lint": "passed after importing URL from node:url in the new test; initial missing-import lint failure resolved",
     "diffCheck": "passed",
     "verifiedCanonicalTargets": "30 returned HTTP 200",
     "build": "not run; dependencies not installed",
